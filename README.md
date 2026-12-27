@@ -81,11 +81,17 @@
 <div align="center">
 
 <a href="https://github.com/NileshR15/Crud_Operation_Api">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=NileshR15&repo=Crud_Operation_Api&theme=tokyonight&hide_border=true" alt="Crud_Operation_Api" />
+  <img src="https://img.shields.io/badge/Crud__Operation__Api-Spring_Boot_REST_API-6a11cb?style=for-the-badge&logo=springboot&logoColor=white" alt="Crud_Operation_Api" />
 </a>
 <a href="https://github.com/NileshR15/CrudoprationSpring">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=NileshR15&repo=CrudoprationSpring&theme=tokyonight&hide_border=true" alt="CrudoprationSpring" />
+  <img src="https://img.shields.io/badge/CrudoprationSpring-Spring_MVC_CRUD-2575fc?style=for-the-badge&logo=spring&logoColor=white" alt="CrudoprationSpring" />
 </a>
+
+<br/><br/>
+
+<img src="https://img.shields.io/github/languages/top/NileshR15/Crud_Operation_Api?style=for-the-badge&color=6a11cb" alt="Top language" />
+<img src="https://img.shields.io/github/last-commit/NileshR15/Crud_Operation_Api?style=for-the-badge&color=2575fc" alt="Last commit" />
+<img src="https://img.shields.io/github/stars/NileshR15/Crud_Operation_Api?style=for-the-badge&logo=github&color=6a11cb" alt="Stars" />
 
 </div>
 
@@ -95,8 +101,13 @@
 
 <div align="center">
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=NileshR15&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" alt="GitHub stats" />
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=NileshR15&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages" />
+<img src="https://img.shields.io/github/followers/NileshR15?label=Followers&style=for-the-badge&logo=github&color=6a11cb" alt="Followers" />
+<img src="https://img.shields.io/github/stars/NileshR15?label=Total%20Stars&style=for-the-badge&logo=github&color=2575fc" alt="Total stars" />
+<img src="https://komarev.com/ghpvc/?username=NileshR15&label=Profile%20views&color=6a11cb&style=for-the-badge" alt="Profile views" />
+
+<br/><br/>
+
+**Top languages:** Java · JavaScript · HTML · CSS
 
 <br/>
 
