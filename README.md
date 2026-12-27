@@ -26,7 +26,7 @@
 
 ### 👉 [Open My Portfolio](https://nileshr15.github.io/NileshR15/)
 
-**My Portfolio** — my glass-style portfolio with skills, experience, projects, education and contact details, hosted on GitHub Pages.
+**My Portfolio** — my portfolio with skills, experience, projects, education and contact details, hosted on GitHub Pages.
 
 <a href="https://nileshr15.github.io/NileshR15/">
   <img src="https://img.shields.io/badge/My_Portfolio-Live_on_GitHub_Pages-6a11cb?style=for-the-badge&logo=githubpages&logoColor=white" alt="My Portfolio" />
@@ -40,7 +40,9 @@
 
 - 🌱 I build web applications with **Java & Spring Boot** — REST APIs, Spring MVC and CRUD apps
 - 🔭 Currently sharpening my backend skills with hands-on Spring projects
-- 📍 Based in **Nagpur, Maharashtra, India** 🇮🇳
+- 🎓 MCA, Savitribai Phule Pune University (2021–2023)
+- 💼 Jr. Software Engineer at Cravita Technologies, Pune (2024) · Software Developer at WebRelier (2023)
+- 📍 Based in **Nagpur / Pune, Maharashtra, India** 🇮🇳
 - 💬 Ask me about **Java, Spring Boot and REST APIs**
 - ⚡ Fun fact: I learn best by building real projects, one commit at a time
 
@@ -50,7 +52,7 @@
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=java,spring,js,html,css,mysql,git,github,vscode,idea&perline=5" alt="Tech stack icons" />
+<img src="https://skillicons.dev/icons?i=java,spring,js,html,css,mysql,postgres,git,github,vscode,idea&perline=6" alt="Tech stack icons" />
 
 <br/><br/>
 
@@ -110,6 +112,9 @@
 
 <a href="https://instagram.com/nileshrangari143">
   <img src="https://img.shields.io/badge/Instagram-%40nileshrangari143-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" />
+</a>
+<a href="https://www.linkedin.com/in/nilesh1315/">
+  <img src="https://img.shields.io/badge/LinkedIn-nilesh1315-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
 </a>
 <a href="https://github.com/NileshR15">
   <img src="https://img.shields.io/badge/GitHub-%40NileshR15-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
