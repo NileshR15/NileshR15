@@ -20,6 +20,22 @@
 
 ---
 
+## 🏠 My Portfolio
+
+<div align="center">
+
+### ✨ [👉 Open My Portfolio — 3D Room](https://github.com/NileshR15/NileshR15/blob/main/index.html) ✨
+
+**My Portfolio** is an interactive **3D room** — drag to look around, tap the desk, posters and door to explore my skills, experience, projects, education and contact details.
+
+<a href="https://github.com/NileshR15/NileshR15/blob/main/index.html">
+  <img src="https://img.shields.io/badge/My_Portfolio-3D_Room-6a11cb?style=for-the-badge&logo=googlechrome&logoColor=white" alt="My Portfolio" />
+</a>
+
+</div>
+
+---
+
 ## 🚀 About Me
 
 - 🌱 I build web applications with **Java & Spring Boot** — REST APIs, Spring MVC and CRUD apps
