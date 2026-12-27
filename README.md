@@ -1,15 +1,13 @@
 # Hi, I'm Nilesh S Rangari 👋
 
 **Java / Spring Boot developer from Nagpur, India** 🇮🇳
-Building **The Digital India** — bulk SMS, OTP SMS, voice SMS, bulk email & digital marketing for businesses across India.
 
-🌐 [thedigitalindia.com](https://thedigitalindia.com) · 📸 Instagram [@nileshrangari143](https://instagram.com/nileshrangari143)
+📸 Instagram [@nileshrangari143](https://instagram.com/nileshrangari143)
 
 ## About me
-- 💼 Running **The Digital India** — Bulk SMS, OTP/Transactional SMS, Voice SMS, WhatsApp Business API, Bulk Email, SEO & Google Ads
 - 🌱 Building web apps with **Java & Spring Boot** (REST APIs, Spring MVC, CRUD apps)
 - 📍 Based in **Nagpur, Maharashtra**
-- 💬 Ask me about bulk SMS APIs, Spring Boot, and digital marketing
+- 💬 Ask me about Java, Spring Boot, and REST APIs
 
 ## Tech stack
 ![Java](https://img.shields.io/badge/Java-ED8B00?style=flat&logo=openjdk&logoColor=white)
@@ -26,8 +24,6 @@ Building **The Digital India** — bulk SMS, OTP SMS, voice SMS, bulk email & di
 - 🔗 [spring1](https://github.com/NileshR15/spring1) — Spring framework practice project
 
 ## Connect
-- 🌐 Website: https://thedigitalindia.com
-- 📧 Email: info@thedigitalindia.com
 - 📸 Instagram: [@nileshrangari143](https://instagram.com/nileshrangari143)
 
 ⭐ Thanks for visiting my profile!
