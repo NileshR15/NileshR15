@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:6a11cb,100:2575fc&height=200&section=header&text=Nilesh%20S%20Rangari&fontSize=48&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Java%20%26%20Spring%20Boot%20Developer%20%7C%20Nagpur%2C%20India&descAlignY=58&descSize=18" width="100%" alt="Nilesh S Rangari banner" />
+<img src="./banner.svg" width="100%" alt="Nilesh S Rangari banner" />
 
 <a href="https://github.com/NileshR15">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=2600&pause=900&color=6A11CB&center=true&vCenter=true&width=560&lines=Hi+%F0%9F%91%8B+I'm+Nilesh+S+Rangari;Java+%26+Spring+Boot+Developer;Building+REST+APIs+%26+Web+Apps;From+Nagpur%2C+India+%F0%9F%87%AE%F0%9F%87%B3" alt="Typing intro" />
@@ -135,6 +135,6 @@
 
 ### ⭐ Thanks for visiting my profile!
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2575fc,100:6a11cb&height=110&section=footer" width="100%" alt="Footer banner" />
+<img src="./footer.svg" width="100%" alt="Footer banner" />
 
 </div>
