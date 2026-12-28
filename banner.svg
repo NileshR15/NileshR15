@@ -1,8 +1,11 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="240" viewBox="0 0 1200 240">
-<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#6a11cb"/><stop offset="1" stop-color="#2575fc"/></linearGradient></defs>
+<defs>
+<linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#00c6ff"/><stop offset=".5" stop-color="#7c3aed"/><stop offset="1" stop-color="#ff2e9a"/></linearGradient>
+<linearGradient id="t" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#ffffff"/><stop offset=".55" stop-color="#a5f3fc"/><stop offset="1" stop-color="#fbcfe8"/></linearGradient>
+</defs>
 <rect width="1200" height="240" fill="url(#g)"/>
-<circle cx="1050" cy="30" r="130" fill="#ffffff" opacity="0.12"/><circle cx="120" cy="230" r="110" fill="#ffffff" opacity="0.10"/>
-<path d="M0 195 Q 300 145 600 195 T 1200 195 V240 H0 Z" fill="#ffffff" opacity="0.18"/>
-<text x="600" y="105" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="56" font-weight="700" fill="#ffffff">Nilesh S Rangari</text>
-<text x="600" y="150" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="24" fill="#eaf2ff">Java &amp; Spring Boot Developer | Nagpur, India</text>
+<circle cx="1050" cy="30" r="130" fill="#ffffff" opacity="0.14"/><circle cx="120" cy="230" r="110" fill="#ffffff" opacity="0.12"/>
+<path d="M0 195 Q 300 145 600 195 T 1200 195 V240 H0 Z" fill="#ffffff" opacity="0.20"/>
+<text x="600" y="105" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="56" font-weight="800" fill="url(#t)">Nilesh S Rangari</text>
+<text x="600" y="152" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="25" font-weight="700" fill="#fef9c3">Java &amp; Spring Boot Developer | Nagpur, India</text>
 </svg>
