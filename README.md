@@ -3,7 +3,7 @@
 <img src="./banner.svg" width="100%" alt="Nilesh S Rangari banner" />
 
 <a href="https://github.com/NileshR15">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=2600&pause=900&color=6A11CB&center=true&vCenter=true&width=560&lines=Hi+%F0%9F%91%8B+I'm+Nilesh+S+Rangari;Java+%26+Spring+Boot+Developer;Building+REST+APIs+%26+Web+Apps;From+Nagpur%2C+India+%F0%9F%87%AE%F0%9F%87%B3" alt="Typing intro" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=2600&pause=900&color=00E5FF&center=true&vCenter=true&width=560&lines=Hi+%F0%9F%91%8B+I'm+Nilesh+S+Rangari;Java+%26+Spring+Boot+Developer;Building+REST+APIs+%26+Web+Apps;From+Nagpur%2C+India+%F0%9F%87%AE%F0%9F%87%B3" alt="Typing intro" />
 </a>
 
 <br/>
